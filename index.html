@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Cookpad</title>
+<script src="jquery-4.0.0.min.js"></script>
+<link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/ui/1.13.2/jquery-ui.js"></script>
+<link rel="stylesheet" href="css/footer.css">
+<link rel="stylesheet" href="css/index.css">
+<link rel="stylesheet" href="css/navbar.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- LOGO -->
+<div class="logo">
+    <div id="logo"><img src="images/logoCookpad.png" alt="logo"></div>
+    <img src="images/cookpad.png" alt="logo">
+    <form class="search-bar">
+    <input type="text" title ="Nhập vào công thức bạn muốn tìm kiếm " placeholder="Tìm kiếm công thức..." id="search">
+    <button type="submit"  ><i class="fa-solid fa-magnifying-glass"></i></button>
+    </form>
+    <a href="contact.html#write-recipe" class="btn-write">+ Viết món mới</a>
+</div>      
+
+<!-- NAVBAR -->
+<div class="navbar">
+<a href="index.html">Trang chủ</a>
+<div class="dropdown">
+    <a href="#" class="dropbtn">Danh mục</a>
+    <div class="dropdown-content">
+        <a href="categories/mon_Viet.html">Món Việt</a>
+        <a href="categories/mon_Han.html">Món Hàn</a>
+        <a href="categories/mon_Nhat.html">Món Nhật</a> </div>
+</div> 
+<a href="categories/khai_vi.html">Khai vị</a>
+<a href="categories/mon_chinh.html">Món chính</a>
+<a href="categories/trang_mieng.html">Tráng miệng</a>
+</div>
+
+<!-- BANNER -->
+<div class="banner">
+    <div class="banner-container">
+        <div class="banner-text">
+            <h1>Chào mừng đến với <span>Cookpad</span></h1>
+            <p>Lưu công thức món ngon để dành tham khảo, lên sóng các sáng tạo món ăn 
+                tại nhà của bạn và chia sẻ ý tưởng với cộng đồng nấu ăn toàn cầu. Biến việc 
+                nấu ăn hàng ngày trở nên thú vị.</p>
+        </div>
+        <div class="banner-visual">
+            <img src="images/cooking-class.png" alt="Banner Cookpad">
+        </div>
+    </div>
+</div>
+<div class="container">
+<!-- MAIN CONTENT -->
+<div class="main">
+<h1>Công thức mới nhất</h1>
+
+<div class="recipe-card">
+    <div class="card-img">
+        <a href="Viet/suonxao.html"><img src="images/suonchuangot.jpg" alt="image"></a>
+    </div>
+    <div class="card-content">
+        <h2><a href="Viet/suonxao.html">Cách làm sườn chua ngọt đậm vị</a></h2>
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+        <div class="recipe-info">
+            <span>⏱ 60 phút</span>
+            <span>🔥 Trung bình</span>
+        </div>
+        <p> Sườn chua ngọt là món ăn hấp dẫn với hương vị hài hòa giữa chua, 
+            ngọt và mặn. Sườn được chiên vàng rồi rim cùng sốt cà chua, 
+            giấm và gia vị, tạo lớp nước sốt sánh đậm đà bám đều từng miếng thịt. 
+            Món ăn rất thích hợp dùng cùng cơm trắng nóng.
+        </p>
+    </div>
+</div>
+
+<div class="recipe-card">
+    <div class="card-img">
+        <a href="Han/canhrongbien.html"><img src="images/Canhrongbien.jpg" alt="image"></a>
+    </div>
+    <div class="card-content">
+        <h2><a href="Han/canhrongbien.html">Cách làm canh rong biển thanh mát</a></h2>
+        <div class="rating">⭐⭐⭐⭐☆</div>
+        <div class="recipe-info">
+            <span>⏱ 30 phút</span>
+            <span>🔥 Dễ</span>
+        </div>
+        <p> Canh rong biển là món ăn truyền thống của Hàn Quốc,
+            có hương vị thanh nhẹ và giàu dinh dưỡng.
+            Rong biển mềm kết hợp cùng thịt bò hoặc hải sản,
+            tạo nên món canh thơm ngon và dễ ăn.
+        </p>
+    </div>
+</div>
+
+<div class="recipe-card">
+    <div class="card-img">
+        <a href="Khaivi/hacao.html"><img src="images/hacao.jpg" alt="image"></a>
+    </div>
+    <div class="card-content">
+        <h2><a href="Khaivi/hacao.html">Cách làm há cảo nhân tôm thịt</a></h2>
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+        <div class="recipe-info">
+            <span>⏱ 90 phút</span>
+            <span>🔥 Trung bình</span>
+        </div>
+        <p> Há cảo là món dimsum nổi tiếng với lớp vỏ mỏng trong suốt,
+            nhân tôm thịt đậm đà và thơm ngon.
+            Khi hấp chín, há cảo mềm mại và giữ được vị ngọt tự nhiên,
+            rất thích hợp dùng trong bữa ăn nhẹ hoặc tiệc gia đình.
+        </p>
+    </div>
+</div>
+
+<div class="recipe-card">
+    <div class="card-img">
+        <a href="Nhat/boxaosot.html"><img src="images/boxaosot.jpg" alt="image"></a>
+    </div>
+    <div class="card-content">
+        <h2><a href="Nhat/boxaosot.html">Cách làm thịt bò sốt Teriyaki chuẩn vị Nhật</a></h2>
+        <div class="rating">⭐⭐⭐⭐☆</div>
+        <div class="recipe-info">
+            <span>⏱ 60 phút</span>
+            <span>🔥 Dễ</span>
+        </div>
+        <p> Thịt bò sốt Teriyaki là món ăn hấp dẫn với phần thịt bò mềm,
+            được xào cùng nước sốt ngọt mặn đặc trưng của Nhật Bản.
+            Món ăn có màu sắc bắt mắt, thơm lừng và rất thích hợp dùng
+            kèm cơm trắng hoặc rau củ xào.
+        </p>
+    </div>
+</div>
+
+<div class="recipe-card">
+    <div class="card-img">
+        <a href="Trangmieng/xoi.html"><img src="images/xoi.jpg" alt="image"></a>
+    </div>
+    <div class="card-content">
+        <h2><a href="Trangmieng/xoi.html">Cách làm xôi xoài ngọt béo</a></h2>
+        <div class="rating">⭐⭐⭐⭐☆</div>
+        <div class="recipe-info">
+            <span>⏱ 60 phút</span>
+            <span>🔥 Dễ</span>
+        </div>
+        <p> Xôi xoài là món tráng miệng nổi tiếng của Thái Lan,
+            kết hợp giữa xôi nếp dẻo, xoài chín ngọt và nước cốt dừa béo thơm.
+            Món ăn có vị ngọt thanh và hương thơm đặc trưng,
+            rất thích hợp dùng lạnh trong những ngày hè.
+        </p>
+    </div>
+</div>
+<div class="recipe-card">
+    <div class="card-img">
+        <a href="Trangmieng/tiramisu.html"><img src="images/tiramisu.jpg" alt="image"></a>
+    </div>
+    <div class="card-content">
+        <h2><a href="Trangmieng/tiramisu.html">Cách làm bánh tiramisu mềm mịn</a></h2>
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+        <div class="recipe-info">
+            <span>⏱ 60 phút</span>
+            <span>🔥 Trung bình</span>
+        </div>
+        <p> Tiramisu là món tráng miệng nổi tiếng của Ý với lớp bánh quy
+            thấm cà phê xen kẽ kem mascarpone béo mịn.
+            Bánh có vị ngọt nhẹ hòa cùng hương cacao,
+            rất thích hợp cho những buổi tiệc hoặc gặp gỡ bạn bè.
+        </p>
+    </div>
+</div>
+
+<div class="recipe-card">
+    <div class="card-img">
+        <a href="Nhat/comluon.html"><img src="images/comluon.jpg" alt="Comluon image"></a>
+    </div>
+    <div class="card-content">
+        <h2><a href="Nhat/comluon.html">Cách làm cơm lươn nướng (Unagi Don)</a></h2>
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+        <div class="recipe-info">
+            <span>⏱ 90 phút</span>
+            <span>🔥 Trung bình</span>
+        </div>
+        <p> Cơm lươn nướng là món ăn nổi tiếng của Nhật Bản với phần lươn
+            được nướng thơm phức, phủ sốt ngọt mặn đậm đà và ăn kèm cơm trắng nóng.
+            Món ăn hấp dẫn bởi hương vị béo mềm của lươn hòa quyện cùng nước sốt đặc trưng.
+        </p>
+    </div>
+</div>
+
+<div class="recipe-card">
+    <div class="card-img">
+        <a href="Trangmieng/macaron.html"><img src="images/macaron.jpg" alt="image"></a>
+    </div>
+    <div class="card-content">
+        <h2><a href="Trangmieng/macaron.html">Cách làm macaron giòn mềm</a></h2>
+        <div class="rating">⭐⭐⭐⭐☆</div>
+        <div class="recipe-info">
+            <span>⏱ 90 phút</span>
+            <span>🔥 Khó</span>
+        </div>
+        <p> Macaron là loại bánh ngọt nổi tiếng của Pháp với lớp vỏ giòn nhẹ,
+            bên trong mềm mịn và nhân kem đa dạng hương vị.
+            Bánh có màu sắc bắt mắt và yêu cầu kỹ thuật cao,
+            thích hợp làm quà tặng hoặc món tráng miệng sang trọng.
+        </p>
+    </div>
+</div>
+
+<div class="recipe-card">
+    <div class="card-img">
+        <a href="Khaivi/nom.html"><img src="images/nom.jpg" alt="image"></a>
+    </div>
+    <div class="card-content">
+        <h2><a href="Khaivi/nom.html">Cách làm nộm thập cẩm</a></h2>
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+        <div class="recipe-info">
+            <span>⏱ 45 phút</span>
+            <span>🔥 Dễ</span>
+        </div>
+        <p> Nộm thập cẩm là món ăn thanh mát với sự kết hợp của rau củ,
+            thịt và nước mắm chua ngọt đậm đà. Món ăn có vị giòn tươi,
+            rất thích hợp làm món khai vị hoặc ăn kèm trong bữa cơm gia đình.
+        </p>
+    </div>
+</div>
+
+<div class="recipe-card">
+    <div class="card-img">
+        <a href="Viet/phobo.html"><img src="images/Pho.jpg" alt="Pho image"></a>
+    </div>
+    <div class="card-content">
+        <h2><a href="Viet/phobo.html">Cách làm phở bò</a></h2>
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+        <div class="recipe-info">
+            <span>⏱ 120 phút</span>
+            <span>🔥 Trung bình</span>
+        </div>
+        <p> Phở bò là món ăn truyền thống của Việt Nam,
+            có hương vị đậm đà, thích hợp cho bữa sáng hoặc bữa tối.</p>
+    </div>
+</div>
+<div class="recipe-card">
+    <div class="card-img">
+        <a href="Han/kimbap.html"><img src="images/kimbap.jpg" alt="image"></a>
+    </div>
+    <div class="card-content">
+        <h2><a href="Han/kimbap.html">Cách làm Kimbap Hàn Quốc đơn giản</a></h2>
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+        <div class="recipe-info">
+            <span>⏱ 60 phút</span>
+            <span>🔥 Dễ</span>
+        </div>
+        <p> Kimbap là món ăn nổi tiếng của Hàn Quốc, gồm cơm cuộn rong biển
+            kết hợp với trứng, xúc xích, cà rốt, dưa leo và nhiều nguyên liệu đa dạng.
+            Món ăn có hương vị hài hòa, tiện lợi và thích hợp cho các bữa ăn nhẹ
+            hoặc mang theo dã ngoại.
+        </p>
+    </div>
+</div>
+</div>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+<h3>Công thức nổi bật</h3>
+<div class="featured-item">
+<img src="images/Udon.jpg">
+<p><a href="Nhat/udon.html">Mì Udon</a></p>
+</div>
+<div class="featured-item">
+<img src="images/bun-cha.jpg">
+<p><a href="Viet/buncha.html">Bún chả</a></p>
+</div>
+<div class="featured-item">
+<img src="images/Canhrongbien.jpg">
+<p><a href="Han/canhrongbien.html">Canh rong biển</a></p>
+</div>
+<div class="featured-item">
+<img src="images/sashimi.jpg">
+<p><a href="Nhat/sashimi.html">Sashimi</a></p>
+</div>
+<div class="featured-item">
+<img src="images/tokbokki.png">
+<p><a href="Han/tokbokki.html">Tokbokki</a></p>
+</div>
+</div>
+</div>
+
+<button id="backToTop" title="Lên đầu trang" style="display:none; position: fixed; bottom: 20px; right: 20px; z-index: 99; border: none; outline: none; background-color: #ff4500; color: white; cursor: pointer; padding: 15px; border-radius: 50%; font-size: 18px;">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-col about-blog">
+                <h2>Cook<span>Pad</span></h2>
+                <p>Nơi chia sẻ những công thức nấu ăn tuyệt vời mỗi ngày.</p>
+            </div>
+            
+            <div class="footer-col menu-links">
+                <h3>Chuyên Mục</h3>
+                <ul>
+                    <li><a href="categories/khai_vi.html">Khai vị</a></li>
+                    <li><a href="categories/mon_Viet.html">Món Việt</a></li>
+                    <li><a href="categories/mon_Han.html">Món Hàn</a></li>
+                    <li><a href="categories/mon_Nhat.html">Món Nhật</a></li>
+                    <li><a href="categories/trang_mieng.html">Tráng miệng</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col contact-info">
+                <h3>Liên Hệ</h3>
+                <p><strong>Email:</strong> lienhe@cookpad.com</p>
+                <p><b>Địa chỉ:</b> Học viện Ngân Hàng, Hà Nội</p>
+                <a href="contact.html#contact" class="contact-btn">Gửi tin nhắn</a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 CookPad. Bài tập nhóm Thiết kế Web.</p>
+            <p style="margin-top: 8px; color: #666; font-weight: 500;">
+                Nhóm 4: Ngô Hải An &nbsp;|&nbsp; Đồng Thị Hà &nbsp;|&nbsp; Nguyễn Ngọc Hà &nbsp;|&nbsp; Hoàng Thị Ngọc Linh
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
